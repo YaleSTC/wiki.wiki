@@ -1,13 +1,13 @@
-# Mac OS X
+## Mac OS X
 
-## Text Editors
+### Text Editors
 * [Sublime Text](http://www.sublimetext.com) (Commercial)
 
-## Diff Tools
+### Diff Tools
 * [Kaleidoscope](http://kaleidoscopeapp.com) (Commercial)
 
-## Database Tools
+### Database Tools
 * [Sequel Pro](http://www.sequelpro.com/) (Donationware)
 
-## Git Tools
+### Git Tools
 * [GitHub App](http://mac.github.com/) (Free)

@@ -1,7 +1,7 @@
 ## Mac OS X
 
 ### Text Editors
-* [Sublime Text](http://www.sublimetext.com) (Commercial)
+* [Sublime Text](http://www.sublimetext.com) (Commercial / Nagware)
 
 ### Diff Tools
 * [Kaleidoscope](http://kaleidoscopeapp.com) (Commercial)

@@ -15,4 +15,5 @@ In application_controller.rb:
     end
 
 In config/application.rb (inside the class Application < Rails::Application block)
+
     config.rubycas.cas_base_url = 'https://secure.its.yale.edu/cas/'

@@ -5,6 +5,7 @@ Put this in your Gemfile:
     gem 'rubycas-client', '2.2.1'
 
 In application_controller.rb:
+
     before_filter RubyCAS::Filter
     before_filter :current_user
     #so we can use current_user in the views

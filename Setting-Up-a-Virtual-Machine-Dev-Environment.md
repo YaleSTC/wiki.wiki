@@ -14,8 +14,9 @@ A virtual machine is a computer running inside a computer. In this case, we'll u
     * Make sure to choose the correct version. For example, if you have a Mac, choose 'VirtualBox 4.2.6 for OS X hosts'.
     * You don't need to download/install any extension packs, SDKs, or the source code.
 2. Install VirtualBox. If you have any questions, see the [VirtualBox user's manual](http://dlc.sun.com.edgesuite.net/virtualbox/4.2.6/UserManual.pdf) (chapter 2)
-3. Download the ['Intro to Rails' virtual machine hard drive](http://snickers.its.yale.edu/intro_to_rails.vdi).
-    * Move the file somewhere safe. You might consider keeping it in a 'Virtual Machines' folder in your 'Documents' folder. You can't delete this file or your VM will break.
+3. Download the ['intro_to_rails.vdi' virtual machine hard drive] (http://snickers.its.yale.edu/intro_to_rails.vdi.gz).
+    * The file is compressed using 'gz' (like a zip file). On a Mac, it may auto-unzip to a '.vdi' file. If not, double-clicking the file will unzip it. On Windows, you may need to download [7-zip](http://www.7-zip.org) or [gzip](http://www.gzip.org) to unzip the file.
+    * Move the .vdi file somewhere safe. You might consider keeping it in a 'Virtual Machines' folder in your 'Documents' folder. You can't delete this file or your VM will break.
 4. Launch VirtualBox and create a new VM.
     * **Name** When prompted, give it a name like 'Rails Development'; For Type, choose **Linux**, for Version: **Ubuntu**.
     * **Memory Size**: this depends on how much RAM your computer has, but the slider should be somewhere near the middle, but definitely in the green area.

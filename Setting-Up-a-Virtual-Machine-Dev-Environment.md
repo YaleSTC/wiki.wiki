@@ -20,7 +20,7 @@ A virtual machine is a computer running inside a computer. In this case, we'll u
     * **Name** When prompted, give it a name like 'Rails Development'; For Type, choose **Linux**, for Version: **Ubuntu**.
     * **Memory Size**: this depends on how much RAM your computer has, but the slider should be somewhere near the middle, but definitely in the green area.
     * **Hard Drive**: Choose *Use an existing virtual hard drive*, click the folder icon, and locate the hard drive file you downloaded and moved earlier; it should be called something like 'intro_to_rails.vdi'.
-    * Click *Create*
+    * Click **Create**.
 5. All done!
 
 ## Using the Virtual Machine
@@ -31,6 +31,11 @@ The VM contains Ubuntu Linux (12.04) with Ruby 1.9.3, Rails 3.2, and Sublime Tex
 
 ### Credentials
 
+The VM has one user account named **student**. This is an administrator account, so you can use it to do anything (including *sudo* in the command line).
+
 **username:** student
 **password:** rails!!!
 
+### Personalization
+
+[Set up Git](https://github.com/YaleSTC/wiki/wiki/Setting-Up-Git)

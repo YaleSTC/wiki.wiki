@@ -2,10 +2,9 @@ Git is a tool that we use to track changes we make to our code (version control)
 
 ## Signup at GitHub
 
-First, you'll need to create an account with GitHub. [Signup Link](https://github.com/signup/free). GitHub is a free service, but if you want to have private code (that others can't see), you either can't keep it in GitHub, or you have to pay them for that service.
+First, you'll need to [create an account with GitHub](https://github.com/signup/free). 
 
-## Join the Intro To Rails Group (a.k.a. organization)
-
+GitHub is a free service, but if you want to have private projects (that others can't see), you'll need to pay for a premium plan or not store it on GitHub. The expectation is that most of the work you'll be doing in this course will be public.
 
 ## Setup Git
 Next, follow the instructions on [GitHub's Setting Up Git page](https://help.github.com/articles/set-up-git). *Note: you should open this link in your Rails Development VM if you're using one. This page has different instructions depending on if you open it in Windows/Mac/Linux).*

@@ -1,0 +1,34 @@
+# Why a Virtual Machine
+
+The instructions below are intended for students in the 'Intro to Rails' course. Setting up a development environment (the tools and programs need to write software) is often the most annoying part of getting started as a developer. Even worse, each computer has its own quirks, so we'd have to provide one-on-one guidance to everyone.
+
+Instead of going through that hassle, we provide you with a virtual machine that is almost certain to work well on any computer (Mac/Win/Linux). If you decide to stick with development after the course, it's worth setting up a real environment on your computer. It may take a few hours, but you'll be more productive in the long run.
+
+If you already have a development environment that meets our requirements, then you can skip this and use that.
+
+# Setup Instructions
+
+1. Download VirtualBox from the [VirtualBox download page](https://www.virtualbox.org/wiki/Downloads).
+    a. Make sure to choose the correct version. If you have a Mac, under VirtualBox binaries, choose 'VirtualBox 4.2.6 for OS X hosts'.
+    b. You don't need to download/install any extension packs, SDKs, or the source code.
+2. Install VirtualBox. It's very straightforward, but if you have any questions, see the [VirtualBox user's manual](http://dlc.sun.com.edgesuite.net/virtualbox/4.2.6/UserManual.pdf) (chapter 2)
+3. Download the 'Intro to Rails' virtual machine hard drive. [Link to virtual machine hard drive file](http://snickers.its.yale.edu/intro_to_rails.vdi).
+    a. Move the file somewhere for safe keeping. I'd suggest creating a sub-folder in your Documents folder.
+4. Launch VirtualBox and create a new virtual machine.
+    a. When prompted, give it a name like **'Rails Development'**, choose Type: **'Linux'**, version: **'Ubuntu'**.
+    b. Memory Size: this depends on how much RAM your computer has, but the slider should be somewhere near the middle, but definitely in the green area.
+    c. Hard Drive: Choose *Use an existing virtual hard drive*, click the folder icon, and locate the hard drive file you downloaded earlier, 'intro_to_rails.vdi'.
+    d. Click *Create*
+5. All done!
+
+# Using the Virtual Machine
+
+To use the virtual machine, launch VirtualBox, select the VM you created above, and click **Start**.
+
+The VM contains Ubuntu Linux (12.04) with Ruby 1.9.3, Rails 3.2, and Sublime Text 2 preinstalled.
+
+## Credentials
+
+**username:** student
+**password:** rails!!!
+

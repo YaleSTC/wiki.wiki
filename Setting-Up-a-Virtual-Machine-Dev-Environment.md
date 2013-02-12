@@ -4,9 +4,11 @@ The instructions below are intended for students in the 'Intro to Rails' course.
 
 Instead of going through that hassle, we provide you with a virtual machine that is almost certain to work well on any computer (Mac/Win/Linux). If you decide to stick with development after the course, it's worth setting up a real environment on your computer. It may take a few hours, but you'll be more productive in the long run.
 
-If you already have a development environment that meets our requirements, then you can skip this and use that.
+If you already have a development environment that meets our requirements, then you can skip this process.
 
 ## Setup Instructions
+
+A virtual machine is a computer running inside a computer. In this case, we'll use a program called VirtualBox to run a computer the linux operating system, which has the a fully-setup Rails development environment.
 
 1. Download VirtualBox from the [VirtualBox download page](https://www.virtualbox.org/wiki/Downloads).
     * Make sure to choose the correct version. If you have a Mac, under VirtualBox binaries, choose 'VirtualBox 4.2.6 for OS X hosts'.

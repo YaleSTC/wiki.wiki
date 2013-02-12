@@ -34,8 +34,8 @@ The VM contains Ubuntu Linux (12.04) with Ruby 1.9.3, Rails 3.2, and Sublime Tex
 
 The VM has one user account named **student**. This is an administrator account, so you can use it to do anything (including *sudo* in the command line).
 
-**username:** student
-**password:** rails!!!
+* **username:** student
+* **password:** rails!!!
 
 ### Personalization
 

@@ -37,6 +37,6 @@ The VM has one user account named **student**. This is an administrator account,
 * **username:** student
 * **password:** rails!!!
 
-### Personalization
+### Next Steps
 
-[Set up Git](https://github.com/YaleSTC/wiki/wiki/Setting-Up-Git)
+You'll want to [set up git](https://github.com/YaleSTC/wiki/wiki/Setting-Up-Git).

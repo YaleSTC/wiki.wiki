@@ -1,5 +1,4 @@
-
-# Why a Virtual Machine
+## Why a Virtual Machine
 
 The instructions below are intended for students in the 'Intro to Rails' course. Setting up a development environment (the tools and programs need to write software) is often the most annoying part of getting started as a developer. Even worse, each computer has its own quirks, so we'd have to provide one-on-one guidance to everyone.
 

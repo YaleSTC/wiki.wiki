@@ -20,7 +20,7 @@ A virtual machine is a computer running inside a computer. In this case, we'll u
 4. Launch VirtualBox and create a new VM.
     * **Name** When prompted, give it a name like 'Rails Development'; For Type, choose **Linux**, for Version: **Ubuntu**.
     * **Memory Size**: this depends on how much RAM your computer has, but the slider should be somewhere near the middle, but definitely in the green area.
-    * **Hard Drive**: Choose *Use an existing virtual hard drive*, click the folder icon, and locate the hard drive file you downloaded and moved earlier; it should be called something like 'intro_to_rails.vdi'.
+    * **Hard Drive**: Choose *Use an existing virtual hard drive*, click the folder icon, and locate the **intro_to_rails.vdi** hard drive file you downloaded and moved earlier.
     * Click **Create**.
 5. All done!
 

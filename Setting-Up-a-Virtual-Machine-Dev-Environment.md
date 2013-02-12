@@ -9,16 +9,16 @@ If you already have a development environment that meets our requirements, then 
 # Setup Instructions
 
 1. Download VirtualBox from the [VirtualBox download page](https://www.virtualbox.org/wiki/Downloads).
-    a. Make sure to choose the correct version. If you have a Mac, under VirtualBox binaries, choose 'VirtualBox 4.2.6 for OS X hosts'.
-    b. You don't need to download/install any extension packs, SDKs, or the source code.
+    * Make sure to choose the correct version. If you have a Mac, under VirtualBox binaries, choose 'VirtualBox 4.2.6 for OS X hosts'.
+    * You don't need to download/install any extension packs, SDKs, or the source code.
 2. Install VirtualBox. It's very straightforward, but if you have any questions, see the [VirtualBox user's manual](http://dlc.sun.com.edgesuite.net/virtualbox/4.2.6/UserManual.pdf) (chapter 2)
 3. Download the 'Intro to Rails' virtual machine hard drive. [Link to virtual machine hard drive file](http://snickers.its.yale.edu/intro_to_rails.vdi).
-    a. Move the file somewhere for safe keeping. I'd suggest creating a sub-folder in your Documents folder.
+    * Move the file somewhere for safe keeping. I'd suggest creating a sub-folder in your Documents folder.
 4. Launch VirtualBox and create a new virtual machine.
-    a. When prompted, give it a name like **'Rails Development'**, choose Type: **'Linux'**, version: **'Ubuntu'**.
-    b. Memory Size: this depends on how much RAM your computer has, but the slider should be somewhere near the middle, but definitely in the green area.
-    c. Hard Drive: Choose *Use an existing virtual hard drive*, click the folder icon, and locate the hard drive file you downloaded earlier, 'intro_to_rails.vdi'.
-    d. Click *Create*
+    * When prompted, give it a name like **'Rails Development'**, choose Type: **'Linux'**, version: **'Ubuntu'**.
+    * Memory Size: this depends on how much RAM your computer has, but the slider should be somewhere near the middle, but definitely in the green area.
+    * Hard Drive: Choose *Use an existing virtual hard drive*, click the folder icon, and locate the hard drive file you downloaded earlier, 'intro_to_rails.vdi'.
+    * Click *Create*
 5. All done!
 
 # Using the Virtual Machine

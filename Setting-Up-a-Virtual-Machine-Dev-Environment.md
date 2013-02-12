@@ -6,7 +6,7 @@ Instead of going through that hassle, we provide you with a virtual machine that
 
 If you already have a development environment that meets our requirements, then you can skip this and use that.
 
-# Setup Instructions
+## Setup Instructions
 
 1. Download VirtualBox from the [VirtualBox download page](https://www.virtualbox.org/wiki/Downloads).
     * Make sure to choose the correct version. If you have a Mac, under VirtualBox binaries, choose 'VirtualBox 4.2.6 for OS X hosts'.
@@ -21,13 +21,13 @@ If you already have a development environment that meets our requirements, then 
     * Click *Create*
 5. All done!
 
-# Using the Virtual Machine
+## Using the Virtual Machine
 
 To use the virtual machine, launch VirtualBox, select the VM you created above, and click **Start**.
 
 The VM contains Ubuntu Linux (12.04) with Ruby 1.9.3, Rails 3.2, and Sublime Text 2 preinstalled.
 
-## Credentials
+### Credentials
 
 **username:** student
 **password:** rails!!!

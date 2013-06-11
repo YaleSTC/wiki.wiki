@@ -7,10 +7,10 @@ Let's use this home page to link to common/main topics.
 * [[Setting Up Your Development Environment]]
 
 ## Git
-[[Basics of Git]]
-[[Git Branching Model]]
-[[Setting Up Git]]
+* [[Basics of Git]]
+* [[Git Branching Model]]
+* [[Setting Up Git]]
 
 ## Tools
-[[Tools]]
-[[Using CAS]]
+* [[Tools]]
+* [[Using CAS]]

@@ -76,7 +76,7 @@ make: *** [build-ext] Error 2
 ```
 ?
 
-There are probably one or two problems here: you have an old, incompatible version of the openssl or readline libraries installed, or rbenv / ruby-build can't find them. To fix:
+There are probably one or two problems here: you have an old, incompatible version of the openssl and/or readline libraries installed, or rbenv / ruby-build can't find them. To fix:
 
 ```
 brew install openssl
@@ -85,7 +85,7 @@ brew install readline
 
 Then try installing with the following options:
 
-```RUBY_CONFIGURE_OPTS="--with-readline-dir=`brew --prefix readline` --with-openssl-dir=`brew-prefix openssl`" rbenv install 2.0.0-p247```
+**```RUBY_CONFIGURE_OPTS="--with-readline-dir=`brew --prefix readline` --with-openssl-dir=`brew-prefix openssl`" rbenv install 2.0.0-p247```**
 
 What is this witchcraft?! Nothing too crazy – `RUBY_CONFIGURE_OPTS` is an option provided by ruby-build which allows you to pass build options to the compiler script. The options `--with-readline-dir` and `--with-openssl-dir` should be pretty straightforward, and `brew --prefix [program_name]` just returns the install directory of the program installed via homebrew.
 

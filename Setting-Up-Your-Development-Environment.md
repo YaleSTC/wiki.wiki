@@ -90,3 +90,8 @@ Then try installing with the following options:
 What is this witchcraft?! Nothing too crazy – `RUBY_CONFIGURE_OPTS` is an option provided by ruby-build which allows you to pass build options to the compiler script. The options `--with-readline-dir` and `--with-openssl-dir` should be pretty straightforward, and `brew --prefix [program_name]` just returns the install directory of the program installed via homebrew.
 
 And if this doesn't work, then, damn.
+
+### Rehash rbenv
+`rbenv rehash`
+
+This command installs shims for all Ruby executables so that rbenv can access them – **always run this after installing a new version of Ruby!**

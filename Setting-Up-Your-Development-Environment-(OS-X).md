@@ -1,4 +1,4 @@
-## Install Homebrew (OS X)
+## Install Homebrew
 http://brew.sh/
 
 ## Install rbenv

@@ -2,7 +2,7 @@
 http://brew.sh/
 
 ## Install rbenv
-```
+```bash
 brew install rbenv
 brew install ruby-build
 ```
@@ -14,7 +14,7 @@ brew install ruby-build
 ### Having trouble compiling Ruby?
 Are you experiencing errors like: 
 
-```
+```bash
 BUILD FAILED
 
 Inspect or clean up the working tree at /var/folders/8h/4rglm83j74dcb2p7vx1n178c0000gn/T/ruby-build.20130913111331.25306
@@ -35,7 +35,7 @@ make: *** [build-ext] Error 2
 
 or
 
-```
+```bash
 BUILD FAILED
 
 Inspect or clean up the working tree at /var/folders/8h/4rglm83j74dcb2p7vx1n178c0000gn/T/ruby-build.20130913110732.3321
@@ -56,7 +56,7 @@ make: *** [build-ext] Error 2
 
 or
 
-```
+```bash
 BUILD FAILED
 
 Inspect or clean up the working tree at /var/folders/8h/4rglm83j74dcb2p7vx1n178c0000gn/T/ruby-build.20130913110305.80528
@@ -78,14 +78,15 @@ make: *** [build-ext] Error 2
 
 There are probably one or two problems here: you have an old, incompatible version of the openssl and/or readline libraries installed, or rbenv / ruby-build can't find them. To fix:
 
-```
+```bash
 brew install openssl
 brew install readline
 ```
 
 Then try installing with the following options:
 
-**```RUBY_CONFIGURE_OPTS="--with-readline-dir=`brew --prefix readline` --with-openssl-dir=`brew-prefix openssl`" rbenv install 2.0.0-p247```**
+**```bash
+RUBY_CONFIGURE_OPTS="--with-readline-dir=`brew --prefix readline` --with-openssl-dir=`brew-prefix openssl`" rbenv install 2.0.0-p247```**
 
 What is this witchcraft?! Nothing too crazy – `RUBY_CONFIGURE_OPTS` is an option provided by ruby-build which allows you to pass build options to the compiler script. The options `--with-readline-dir` and `--with-openssl-dir` should be pretty straightforward, and `brew --prefix [program_name]` just returns the install directory of the program installed via homebrew.
 

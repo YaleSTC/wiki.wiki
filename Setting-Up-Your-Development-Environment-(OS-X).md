@@ -96,3 +96,6 @@ And if this doesn't work, then, damn.
 `rbenv rehash`
 
 This command installs shims for all Ruby executables so that rbenv can access them – **always run this after installing a new version of Ruby!**
+
+## Install a Text Editor
+You should install either [Sublime Text 3](http://www.sublimetext.com/3) or [Vim](https://code.google.com/p/macvim/). You're welcome to try [TextMate 2](http://macromates.com/download) but it's not as good as either Sublime or Vim anymore. It is useful for some Rails / Ruby tasks out of the box though, whereas for Sublime and Vim you'd have to configure several keyboard shortcuts yourself.

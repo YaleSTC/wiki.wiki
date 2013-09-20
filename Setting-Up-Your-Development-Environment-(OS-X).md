@@ -10,6 +10,11 @@ http://brew.sh/
 
 After you install, then run `brew doctor` to check for any potential conflicts. Do everything `brew doctor` recommends you do.
 
+## Install git
+`brew install git`
+
+Although OS X ships with git, it's pretty old, so you'll want to use the latest version.
+
 ## Install rbenv
 ```bash
 brew install rbenv

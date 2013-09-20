@@ -1,3 +1,10 @@
+## Install Xcode 5 & Command Line Tools
+https://developer.apple.com/xcode/
+
+After you install Xcode, you'll need to install the Command Line Tools, or else you won't be able to compile anything. Go to Preferences > Downloads > Command Line Tools > Install.
+
+If you have a Terminal window open, close it and reopen it.
+
 ## Install Homebrew
 http://brew.sh/
 

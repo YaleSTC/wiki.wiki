@@ -8,6 +8,8 @@ If you have a Terminal window open, close it and reopen it.
 ## Install Homebrew
 http://brew.sh/
 
+After you install, then run `brew doctor` to check for any potential conflicts. Do everything `brew doctor` recommends you do.
+
 ## Install rbenv
 ```bash
 brew install rbenv

@@ -10,6 +10,8 @@ http://brew.sh/
 
 After you install, then run `brew doctor` to check for any potential conflicts. Do everything `brew doctor` recommends you do.
 
+To set up tab completion, see: https://github.com/mxcl/homebrew/wiki/Tips-N%27-Tricks#command-tab-completion
+
 ## Install git
 `brew install git`
 

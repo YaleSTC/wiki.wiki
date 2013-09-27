@@ -12,6 +12,7 @@
 * Erin: PNut has met once, and has decided to scrap the existing codebase. Another meeting tomorrow with ITG to help plan.
 * Hugh: Shifts has first meeting tonight. No other updates.
 * Hengchu: Our meeting with Dave Galassi went well, Henchu to take notes and convert them into actionable items / spec for review.
+* Austin: Reservations meeting for the first time Friday, will post updates after meeting. Waiting to continue development until after changes from summer are deployed to bmec instance and manually tested.
 	
 # Team Lead Duties:
 

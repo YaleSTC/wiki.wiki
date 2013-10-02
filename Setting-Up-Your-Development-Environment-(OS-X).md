@@ -17,6 +17,9 @@ To set up tab completion, see: https://github.com/mxcl/homebrew/wiki/Tips-N%27-T
 
 Although OS X ships with git, it's pretty old, so you'll want to use the latest version.
 
+## Install MySQL
+[TODO]
+
 ## Install rbenv
 ```bash
 brew install rbenv

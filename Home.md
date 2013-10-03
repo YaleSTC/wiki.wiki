@@ -17,3 +17,6 @@ Let's use this home page to link to common/main topics.
 ## Tools
 * [[Tools]]
 * [[Using CAS]]
+
+## Other Resources
+* [YEI Tech Bootcamp Resources](https://github.com/yale-stc-developer-curriculum/YEI-STC-Bootcamp-2013/wiki/Resources)

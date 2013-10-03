@@ -11,6 +11,9 @@ Let's use this home page to link to common/main topics.
 * [[Git Branching Model]]
 * [[Setting Up Git]]
 
+## Rails
+* [[Rails Basics]]
+
 ## Tools
 * [[Tools]]
 * [[Using CAS]]

@@ -18,7 +18,11 @@ To set up tab completion, see: https://github.com/mxcl/homebrew/wiki/Tips-N%27-T
 Although OS X ships with git, it's pretty old, so you'll want to use the latest version.
 
 ## Install MySQL
-[TODO]
+`brew install mysql`
+
+Although you could compile it yourself without a package manager, the uninstallation process (whenever you need to upgrade) is a mofo. Having homebrew manage it is much easier. If you are concerned about having homebrew automatically upgrade it without your consent, you can always run: `brew pin mysql`
+
+
 
 ## Install rbenv
 ```bash

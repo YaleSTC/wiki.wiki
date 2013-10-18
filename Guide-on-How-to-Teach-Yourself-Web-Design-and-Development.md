@@ -33,6 +33,9 @@ I'm putting these first, but I'll reference many of them in my 'Suggested Path' 
 * [CodeAcademy](http://www.codecademy.com) - ***Somewhat Recommended*** - Much like CodeSchool in that it's interactive, but not as much video content.
 * [Thinkful](http://www.thinkful.com) - Not free, but this is a great way to get one-on-one help and mentorship from an experienced programmer if you want it. The mentors usually offer their own curriculum as well. 
 
+#### Video Tutorials
+* [Lynda.com](http://www.lynda.com/portal/yale) - If watching videos is more your thing, Lynda.com has some fantastic courses on everything from design and OO principles, to Rails and Node.js. Everyone with a Yale NetID has access!
+
 #### Course Wiki
 
 We built a [course wiki](https://github.com/yale-stc-developer-curriculum/YEI-STC-Bootcamp-2013/wiki) for the bootcamp I taught this summer. It may be useful. In particular, you probably care about the [main page](https://github.com/yale-stc-developer-curriculum/YEI-STC-Bootcamp-2013/wiki), the [resources page](https://github.com/yale-stc-developer-curriculum/YEI-STC-Bootcamp-2013/wiki/Resources), and the [assignments page](https://github.com/yale-stc-developer-curriculum/YEI-STC-Bootcamp-2013/wiki/Assignments).

@@ -40,6 +40,8 @@ I'm putting these first, but I'll reference many of them in my 'Suggested Path' 
 
 We built a [course wiki](https://github.com/yale-stc-developer-curriculum/YEI-STC-Bootcamp-2013/wiki) for the bootcamp I taught this summer. It may be useful. In particular, you probably care about the [main page](https://github.com/yale-stc-developer-curriculum/YEI-STC-Bootcamp-2013/wiki), the [resources page](https://github.com/yale-stc-developer-curriculum/YEI-STC-Bootcamp-2013/wiki/Resources), and the [assignments page](https://github.com/yale-stc-developer-curriculum/YEI-STC-Bootcamp-2013/wiki/Assignments).
 
+#### Additional Resources
+* [Thoughtbot Trails](https://learn.thoughtbot.com/trails) - A really fantastic aggregate of tons of resources organized in "trails" to follow for mastery. You can keep track of your progress if you make an account.
 
 ## Suggested Path (for Web Development)
 

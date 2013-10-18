@@ -30,7 +30,7 @@ I'm putting these first, but I'll reference many of them in my 'Suggested Path' 
 
 * [TreeHouse](http://teamtreehouse.com) - ***Highly Recommended*** - Interactive and lots of  content. Very project-focused and great for beginners.  $25 / month. I believe you can pay a bit extra for mentors (not sure if it's worth it).
 * [CodeSchool](https://www.codeschool.com/) - ***Highly Recommended.*** Also $25 / month, but it's a great value once you get some more experience. They have courses on HTML/CSS/JavaScript, design techniques, Ruby & Rails, iOS, and more. Even better, everything is interactive and works right in your web browser. This means you can get started without all the hassle of configuring your computer for programming. 
-* [CodeAcademy](http://www.codecademy.com) - ***Somewhat Recommended*** - Much like CodeSchool in that it's interactive, but not as much video content.
+* [CodeAcademy](http://www.codecademy.com) - ***Somewhat Recommended*** - Much like CodeSchool in that it's interactive, but not as much video content. (Excellent for practicing syntax and learning some APIs.)
 * [Thinkful](http://www.thinkful.com) - Not free, but this is a great way to get one-on-one help and mentorship from an experienced programmer if you want it. The mentors usually offer their own curriculum as well. 
 
 #### Video Tutorials

@@ -13,6 +13,7 @@ Let's use this home page to link to common/main topics.
 
 ## Rails
 * [[Rails Basics]]
+* [[Common Errors]]
 
 ## Tools
 * [[Tools]]

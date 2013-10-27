@@ -22,7 +22,7 @@ If you want to build apps for the web, here are the things you need to learn, in
 
 If you want to build non-web apps (like maybe something to do with statistical analysis), you can skip HTML/CSS/Javascript/Web Frameworks, and just learn the Fundamentals of Programming, and then dive into advanced programming topics as you need them for your project.
 
-### Resources
+### Learning Tools
 
 I'm putting these first, but I'll reference many of them in my 'Suggested Path' below.
 

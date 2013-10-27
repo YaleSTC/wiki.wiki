@@ -4,11 +4,11 @@ I'll start by saying that the best way to learn, and more importantly, to stay m
 
 Another thing to keep in mind is that learning to program seems to be a bit different than most other things we self-learn, which catches some people up.
 
-First off, it's very non-linear: there are many ways to start and no specific 'order' to learn things in. My best advice here is to follow the general outline I've provided below, and once you have the basics, try to start building your project. Each time you get stuck or come across a new topic, spend some time learning about that topic and then apply it to your project. Rinse and repeat, and eventually you'll finish it!
+First off, it's very **non-linear**: there are many ways to start and no specific 'order' to learn things in. My best advice here is to follow the general outline I've provided below, and once you have the basics, try to start building your project. Each time you get stuck or come across a new topic, spend some time learning about that topic and then apply it to your project. Rinse and repeat, and eventually you'll finish it!
 
-Second, almost all concepts are inter-related, often to more complex concepts. Sometimes you'll get a glimpse of these more complex concepts, but you have to hold off on diving into them until you're ready.
+Second, almost all **concepts are inter-related**, often to more complex concepts. Sometimes you'll get a glimpse of these more complex concepts, but you have to hold off on diving into them until you're ready.
 
-Finally, it's really easy to get stuck on trivial problems (i.e. things that aren't relevant or interesting). It's not uncommon for new programmers to get stuck for hours on a problem that an intermediate programmer could find and fix in 30 seconds. My advice here is to not be afraid to ask for help when you're stuck. I am happy to help you with any questions you have or when you get stuck, and [StackOverflow](http://stackoverflow.com) is a great place to ask for help online.
+Finally, it's really **easy to get stuck on trivial problems** (i.e. things that aren't relevant or interesting). It's not uncommon for new programmers to get stuck for hours on a problem that an intermediate programmer could find and fix in 30 seconds. My advice here is to not be afraid to ask for help when you're stuck. I am happy to help you with any questions you have or when you get stuck, and [StackOverflow](http://stackoverflow.com) is a great place to ask for help online.
 
 ## Skills Overview
 

@@ -46,7 +46,9 @@ We built a [course wiki](https://github.com/yale-stc-developer-curriculum/YEI-ST
 ## Suggested Path (for Web Development)
 
 ### HTML / CSS
-#### Goal: Build a personal site.
+```
+Goal: Build a personal site.
+```
 
 1. Go through the [Become a Web Designer Path](http://teamtreehouse.com/learning-adventures/become-a-web-designer) on TreeHouse or the [HTML/CSS Path on CodeSchool](https://www.codeschool.com/paths/html-css).
 2. Read this amazing guide to HTML / CSS -  [A Practical Guide to HTML & CSS](http://learn.shayhowe.com) (this can be done while you do step 3).
@@ -56,7 +58,10 @@ We built a [course wiki](https://github.com/yale-stc-developer-curriculum/YEI-ST
 ### Fundamentals of Programming
 I'd start with Ruby (especially for web development), but Python would be OK too.
 
-#### Goals: *Easy:* Build a simple (non-web) program; *Harder:* solve a PuzzleNode challenge
+```
+Easy Goal: Build a simple (non-web) program
+Hard Goal: Solve a PuzzleNode challenge
+```
 
 0. Get familiar with the 'terminal' (or 'console' as it's sometimes called). Complete the [Treehouse Console Foundations Course](http://teamtreehouse.com/library/programming/console-foundations).
 1. Go through ***either*** [CodeSchool's Ruby Path](https://www.codeschool.com/paths/ruby) or [TreeHouse's Intro to Programming](http://teamtreehouse.com/library/programming/introduction-to-programming) and [Ruby Foundations](http://teamtreehouse.com/library/programming/ruby-foundations) courses.
@@ -65,13 +70,17 @@ I'd start with Ruby (especially for web development), but Python would be OK too
 
 
 ### JavaScript
-#### Goal: Build a simple interactive website using JS
+```
+Goal: Build a simple interactive website using JS
+```
 
 1. Complete the [Treehouse JavaScript Path](http://teamtreehouse.com/learning-adventures/learn-javascript-and-jquery) or [CodeSchool's JavaScript Path](https://www.codeschool.com/paths/javascript)
 2. Browse some reference material here just to see what's out there: [JS References](https://github.com/yale-stc-developer-curriculum/YEI-STC-Bootcamp-2013/wiki/Resources#javascript)
 
 ### Ruby on Rails
-#### Goal: Build an awesome interactive web application that can store and manipulate data
+```
+Goal: Build an awesome interactive web application that can store and manipulate data
+```
 
 Note, if you prefer books [Agile Web Development with Rails](http://pragprog.com/book/rails4/agile-web-development-with-rails-4) is the best.
 

@@ -18,7 +18,7 @@ If you want to build apps for the web, here are the things you need to learn, in
 * **CSS** - For styling them so they look nice
 * **Fundamentals of Programming** - All programming languages share common features (variables, loops, arrays, etc) that you need to learn. An good language to learn would be Ruby or Python.
 * **JavaScript** - Once you feel comfortable with one language, you can start learning JS. This is the language used in web browsers to make web pages interactive.
-* **Web Framework** - Building a 'backend' with a framework is what distinguishes a web app from a static website. Popular examples include Ruby on Rails or Django (a Python framework).
+* **Web Framework** - Building a 'backend' with a framework is what distinguishes a web app from a static website. A framework makes it significantly easier (read: possible) to make an interactive application. Popular web framework examples include Rails (which uses Ruby) or Django (which uses Python).
 
 If you want to build non-web apps (like maybe something to do with statistical analysis), you can skip HTML/CSS/Javascript/Web Frameworks, and just learn the Fundamentals of Programming, and then dive into advanced programming topics as you need them for your project.
 

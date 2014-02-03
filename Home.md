@@ -2,6 +2,9 @@ Welcome to the STC Dev wiki!
 
 Let's use this home page to link to common/main topics.
 
+## STC Projects
+[[STC Projects]] page.
+
 ## Environment
 
 * [[Setting Up Your Development Environment (OS X)]]

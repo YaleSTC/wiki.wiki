@@ -12,6 +12,7 @@
 - Mailing List Tools (private repository)
   - A suite of apps to allow students to migrate lists from Pantheon -> Mailman or EliApps, and Mailman -> EliApps.
   - Also includes features to allow ITS staff to create lists more easily on-demand for students.
+- YaleMobile
 
 
 ###Maintenance Mode

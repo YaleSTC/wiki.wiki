@@ -8,7 +8,7 @@ These instructions work for Ubuntu 12.04 Linux.
 
 ## Install Ruby on Rails with rbenv
 The article below explains how to install Ruby and Rails using rbenv on Ubuntu 12.04.
-Make sure that you install version of ruby that your project uses. That version may not be the one suggested by the article (which is 1.9.3-p392).
+Make sure that you install the version of ruby that your project uses. That version may not be the one suggested by the article (which is 1.9.3-p392).
 
 https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-with-rbenv--2
 

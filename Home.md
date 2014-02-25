@@ -8,6 +8,7 @@ Let's use this home page to link to common/main topics.
 ## Environment
 
 * [[Setting Up Your Development Environment (OS X)]]
+* [[Setting Up Your Development Environment (Ubuntu Linux)]]
 
 ## Git
 * [[Basics of Git]]

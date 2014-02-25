@@ -14,4 +14,4 @@ https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-
 
 ## Install a Text Editor
 You should install either [Sublime Text 3](http://www.sublimetext.com/3) or Vim 
-'sudo apt-get install vim'
+`sudo apt-get install vim`

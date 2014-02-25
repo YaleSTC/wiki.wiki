@@ -13,4 +13,5 @@ Make sure that you install version of ruby that your project uses. That version 
 https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-with-rbenv--2
 
 ## Install a Text Editor
-You should install either [Sublime Text 3](http://www.sublimetext.com/3) or Vim 'sudo apt-get install vim'.
+You should install either [Sublime Text 3](http://www.sublimetext.com/3) or Vim 
+'sudo apt-get install vim'

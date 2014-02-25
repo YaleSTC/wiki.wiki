@@ -33,6 +33,7 @@ brew install ruby-build
 ## Install Ruby 2.0
 `rbenv install 2.0.0-p247*`
 *Use latest patch here unless we discover a reason not to.
+[https://github.com/sstephenson/rbenv/#installing-ruby-versions](https://github.com/sstephenson/rbenv/#installing-ruby-versions)
 
 ### Having trouble compiling Ruby?
 Are you experiencing errors like: 

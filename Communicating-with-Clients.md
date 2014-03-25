@@ -1,29 +1,36 @@
-We make software for people, and doing things to help people is often the best part of the job :)
-
-##How We Get Feedback
-1. Emails from users (often sent to the managers, then forwarded to the teams)
-2. Google form submissions (most STC applications have a link to this at the bottom of the app)
-3. IdeaScale
-4. We periodically ask for feedback from people who use the software
+We make software for people, and doing things to help people is often the best part of the job :D
+Feedback comes from email, the google form, IdeaScale, and sometimes we proactively gather it.
 
 ##Who Works On Feedback
 Every member of a team is expected to help communicate with clients. Additionally, each project will have one or two people set to be the primary people working on "client communication".
 
-###Client Communication Leads
-1. Respond to feedback received by email
-1. Respond to feedback from the google form
-  1. Ask a manager for access if you don't have it already
-  2. You should turn on email notifications by using Tools => Notification Rules.
-  3. If appropriate, create a github issue or add a note to an existing one.
-  4. If we have an email address, email the client
-    1. Thanking them for submitting feedback to us
-    2. Telling them how we're working on it
-    3. Telling them when this might be worked on (maybe what we're working on currently and how we decide what to work on first?)
-  6. Periodically go back and update people who submitted feedback on how our progress is
-1. Respond to feedback in IdeaScale (more details coming after the IdeaScale session)
-1. Periodically coordinate with people to meet in person to discuss how the software is working for them, and record any issues they have
+##Workflow
+Here's the general workflow:
+1. We get feedback! Gold!
+2. If appropriate, create a github issue or add a note to an existing one.
+3. If we have an email address, email the client
+  1. Thanking them for submitting feedback to us
+  2. Telling them how we're working on it
+  3. Telling them when this might be worked on (maybe what we're working on currently and how we decide what to work on first?)
+4. Periodically go back and update people who submitted feedback on how our progress is
 
 ###Example Thank You Email
 ```
 (email goes here)
 ```
+
+##Types of Feedback
+###Respond to feedback received by email
+Often the managers will get emails directly, and these will be forwarded to the team.
+###Respond to feedback from the google form
+Most STC applications have a link to a google form at the bottom of the app.
+
+For access, ask a manager. You should turn on email notifications so you'll get an email when an idea is submitted - by using Tools => Notification Rules.
+
+When you create an issue or email the client, make a note in the appropriate column. For the github issue include a link to the github issue. For the communication, include who sent the communication and a summary, and cc the team's email address on any of these emails.
+
+###IdeaScale
+(more details coming after the IdeaScale session)
+
+###Outreach
+Periodically coordinate with people to meet in person to discuss how the software is working for them, and record any issues they have

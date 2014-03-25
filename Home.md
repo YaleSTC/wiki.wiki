@@ -3,8 +3,8 @@ Welcome to the STC Dev wiki!
 Let's use this home page to link to common/main topics.
 
 ## STC Projects
-List of current/previous [[STC Projects]]
-[[Communicating with Clients]]
+- List of current/previous [[STC Projects]]
+- [[Communicating with Clients]]
 
 ## Environment
 

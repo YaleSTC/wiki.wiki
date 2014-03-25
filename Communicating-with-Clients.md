@@ -33,4 +33,4 @@ When you create an issue or email the client, make a note in the appropriate col
 (more details coming after the IdeaScale session)
 
 ###Outreach
-Periodically coordinate with people to meet in person to discuss how the software is working for them, and record any issues they have
+We'll periodically coordinate with people to meet in person to discuss how the software is working for them. We'll help them use existing features properly and record any issues they have.

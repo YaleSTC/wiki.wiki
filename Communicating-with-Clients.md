@@ -6,6 +6,7 @@ Every member of a team is expected to help communicate with clients. Additionall
 
 ###Workflow
 Here's the general workflow:
+
 1. We get feedback! Gold!
 2. If appropriate, create a github issue or add a note to an existing one.
 3. If we have an email address, email the client

@@ -26,3 +26,15 @@ Let's use this home page to link to common/main topics.
 
 ## Other Resources
 * [YEI Tech Bootcamp Resources](https://github.com/yale-stc-developer-curriculum/YEI-STC-Bootcamp-2013/wiki/Resources)
+
+
+***
+## Contact Us
+- Management
+  - dev-mgt@yale.edu
+- Project Teams
+  - pNut: stc-developers-pnut@elilists.yale.edu
+  - Reservations: stc-developers-reservations@elilists.yale.edu
+  - Shifts: stc-developers-shifts@elilists.yale.edu
+  - Wifi Reporter: stc-developers-wifireporter@elilists.yale.edu
+  - YaleMobile: stc-developers-yalemobile@elilists.yale.edu

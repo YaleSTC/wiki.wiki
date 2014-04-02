@@ -16,8 +16,13 @@ Here's the general workflow:
 4. Periodically go back and update people who submitted feedback on how our progress is
 
 ####Example Thank You Email
+
 ```
-(email goes here)
+Hi [NAME], I’m one of the student developers working on [APP] and I just wanted to thank you for submitting your [feature
+request/bug report]. I’ve forwarded it to the rest of the team and we’ll keep you posted as we evaluate and work on it. Thanks
+again!
+
+[YOUR NAME]
 ```
 
 ###Types of Feedback

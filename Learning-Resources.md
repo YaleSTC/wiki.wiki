@@ -183,6 +183,9 @@ As the course goes on, these may become useful:
 * Sidebar Enhancements
 * Trailing Spaces
 
+###SublimeText Details
+* OS X: You can use `cmd + shift + w` to have the window close when you close the last file. [ref](http://www.sublimetext.com/forum/viewtopic.php?f=3&t=14943)
+
 ##APIs
 * http://www.codecademy.com/tracks/apis
 

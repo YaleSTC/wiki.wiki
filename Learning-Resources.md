@@ -45,6 +45,7 @@
 ###Further Reading
 * [Understanding Ruby Symbols](http://glu.ttono.us/articles/2005/08/19/understanding-ruby-symbols)
 * [Humble Little Ruby Book](http://www.humblelittlerubybook.com/)
+* [Loops & Iterators](http://www.skorks.com/2009/09/a-wealth-of-ruby-loops-and-iterators/)
 
 ###Cheat Sheets
 * [ZenSpider's Cheat Sheet](http://www.zenspider.com/Languages/Ruby/QuickRef.html)

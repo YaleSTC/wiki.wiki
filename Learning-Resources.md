@@ -182,3 +182,6 @@ As the course goes on, these may become useful:
 * SCSS
 * Sidebar Enhancements
 * Trailing Spaces
+
+##Pair Programming
+* http://articles.coreyhaines.com/posts/thoughts-on-pair-programming/

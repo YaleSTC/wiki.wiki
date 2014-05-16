@@ -15,6 +15,7 @@ Let's use this home page to link to common/main topics.
 * [[Basics of Git]]
 * [[Git Branching Model]]
 * [[Setting Up Git]]
+* [[Hub Issue to Pull Request Conversion]]
 
 ## Rails
 * [[Rails Basics]]

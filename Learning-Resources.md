@@ -183,5 +183,11 @@ As the course goes on, these may become useful:
 * Sidebar Enhancements
 * Trailing Spaces
 
+##APIs
+* http://www.codecademy.com/tracks/apis
+
 ##Pair Programming
 * http://articles.coreyhaines.com/posts/thoughts-on-pair-programming/
+*http://realsearchgroup.org/pairlearning/educators.php
+* https://www.ncwit.org/resources/pair-programming-box-power-collaborative-learning
+* https://github.com/nlloyd/SubliminalCollaborator

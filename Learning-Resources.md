@@ -199,7 +199,8 @@ As the course goes on, these may become useful:
 
 ##UI/UX/HCI
 User Interface / User Design / User Experience / Human Computer Interaction
-* hci-class.org
-  * excellent online course. It's definitely worth watching the first couple (3?) of weeks' lectures at least. If you're into it, watch more!
+* http://hci-class.org
+  * excellent online course. It's definitely worth watching the first couple (3?) of weeks' lectures at least.
+  * You can watch lectures if you click "preview course" even if you don't sign up (although it's free and riskless to sign up and keep track of your progress)
 * http://thehipperelement.com/post/75476711614/ux-crash-course-31-fundamentals
   * A good online resource that goes through design fundamentals

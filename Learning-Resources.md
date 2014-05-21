@@ -196,3 +196,10 @@ As the course goes on, these may become useful:
 *http://realsearchgroup.org/pairlearning/educators.php
 * https://www.ncwit.org/resources/pair-programming-box-power-collaborative-learning
 * https://github.com/nlloyd/SubliminalCollaborator
+
+##UI/UX/HCI
+User Interface / User Design / User Experience / Human Computer Interaction
+* hci-class.org
+  * excellent online course. It's definitely worth watching the first couple (3?) of weeks' lectures at least. If you're into it, watch more!
+* http://thehipperelement.com/post/75476711614/ux-crash-course-31-fundamentals
+  * A good online resource that goes through design fundamentals

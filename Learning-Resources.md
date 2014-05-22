@@ -22,6 +22,20 @@
   * OS X's Terminal application has a lot of configurable settings under Preferences.
   * [[Dotfiles]] can help make your command prompt beautiful
 
+##Git
+* [Try Git](http://www.codeschool.com/courses/try-git) - A great interactive intro to git. Start here.
+* [Git Immersion](http://gitimmersion.com/) - A great next step to take what you learned in 'Try Git' and 
+apply it to your own computer.
+* [The Git Flow model](http://nvie.com/archives/323) - We follow this methodology of creating branches for features, bug fixes, development, etc.
+* [Learn Git Branching](http://pcottle.github.io/learnGitBranching/) - a very interactive very visual tutorial explaining branching
+* [Git Visual Cheatsheet](http://ndpsoftware.com/git-cheatsheet.html) - great for reference while you're coding ("what's that command again?")
+
+###Supplementary
+* [The Git Book](http://git-scm.com/book) - A solid, complete reference to Git.
+* [Git from the bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf) - This is geared for those of you with strong CS backgrounds who want to learn how git really works. It's interesting, but definitely **optional**.
+* [Build Git](http://kushagragour.in/blog/2014/01/build-git-learn-git/) - A tutorial where you build your own version of git using javascript. Gives you a deep understanding of how git works.
+* [Handy Git tips to stop you getting fired](http://blog.apiaxle.com/post/handy-git-tips-to-stop-you-getting-fired/)
+
 
 ##Ruby
 ###Core Content
@@ -73,20 +87,6 @@
 
 ###ERB
 * [Stuart Ellis' Guide to .erb](http://www.stuartellis.eu/articles/erb/)
-
-##Git
-* [Try Git](http://www.codeschool.com/courses/try-git) - A great interactive intro to git. Start here.
-* [Git Immersion](http://gitimmersion.com/) - A great next step to take what you learned in 'Try Git' and 
-apply it to your own computer.
-* [The Git Flow model](http://nvie.com/archives/323) - We follow this methodology of creating branches for features, bug fixes, development, etc.
-* [Learn Git Branching](http://pcottle.github.io/learnGitBranching/) - a very interactive very visual tutorial explaining branching
-* [Git Visual Cheatsheet](http://ndpsoftware.com/git-cheatsheet.html) - great for reference while you're coding ("what's that command again?")
-
-###Supplementary
-* [The Git Book](http://git-scm.com/book) - A solid, complete reference to Git.
-* [Git from the bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf) - This is geared for those of you with strong CS backgrounds who want to learn how git really works. It's interesting, but definitely **optional**.
-* [Build Git](http://kushagragour.in/blog/2014/01/build-git-learn-git/) - A tutorial where you build your own version of git using javascript. Gives you a deep understanding of how git works.
-* [Handy Git tips to stop you getting fired](http://blog.apiaxle.com/post/handy-git-tips-to-stop-you-getting-fired/)
 
 ##Rails
 * [Agile Web Development with Rails, 4th Ed](http://www.amazon.com/Agile-Web-Development-Rails-Programmers/dp/097669400X)

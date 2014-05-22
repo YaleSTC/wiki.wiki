@@ -18,8 +18,10 @@
 
 ##The Command Line
 * [Learn the Command Line the Hard Way](http://cli.learncodethehardway.org/book/) - a somewhat long, but complete (exercise-heavy) guide to using the command line. If you're not already comfortable with the command line, you should do this. If you are comfortable with the command line, you should still probably do this.
-* [[Dotfiles]] can help make your command prompt beautiful
-* OS X's Terminal application has a lot of configurable settings under Preferences.
+* Customizing
+  * OS X's Terminal application has a lot of configurable settings under Preferences.
+  * [[Dotfiles]] can help make your command prompt beautiful
+
 
 ##Ruby
 ###Core Content

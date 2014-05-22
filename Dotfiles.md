@@ -11,9 +11,6 @@
     * prompt displays your current ruby version (from rbenv)
 
 
-##Presentations
-- [Maria's Presentation](https://docs.google.com/a/yale.edu/presentation/d/1pMwYgHE_O7bXzc4skrPFuYE9u92dtDyYc2xN1QdWGCQ/edit#slide=id.gd46e5ba4_020)
-
 ##Examples
 - Ones that use zsh (advanced, nobody should do this until months of programming)
   - [Holman's Dotfiles](https://github.com/holman/dotfiles) - a model for storing dotfiles on github. [blog post](http://zachholman.com/2010/08/dotfiles-are-meant-to-be-forked/)
@@ -26,3 +23,7 @@
 
 ##Specific Tips
 - [Git in Bash Prompt](http://code-worrier.com/blog/git-branch-in-bash-prompt/)
+
+
+##Presentations
+- [Maria's Presentation](https://docs.google.com/a/yale.edu/presentation/d/1pMwYgHE_O7bXzc4skrPFuYE9u92dtDyYc2xN1QdWGCQ/edit#slide=id.gd46e5ba4_020)

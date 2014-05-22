@@ -20,6 +20,7 @@
 * [Learn the Command Line the Hard Way](http://cli.learncodethehardway.org/book/) - a somewhat long, but complete (exercise-heavy) guide to using the command line. If you're not already comfortable with the command line, you should do this. If you are comfortable with the command line, you should still probably do this.
 
 ###Making it more Usable
+* Check out some example dotfiles [here](https://github.com/yale-stc-developer-curriculum/YEI-STC-Bootcamp-2013/wiki/Terminal-setup) (but they use weird packages, let's make our own?).
 * Here are some things you can get the command line to do via your .bash_profile file.
   * tab autocompletion
   * press up arrow to see previous commands

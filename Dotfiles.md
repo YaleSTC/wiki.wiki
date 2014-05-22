@@ -29,3 +29,4 @@
 
 ##Specific Tips
 - [Git in Bash Prompt](http://code-worrier.com/blog/git-branch-in-bash-prompt/)
+- [Changing Command Prompt](http://www.cyberciti.biz/tips/howto-linux-unix-bash-shell-setup-prompt.html)

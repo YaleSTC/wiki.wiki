@@ -1,7 +1,8 @@
 ##What are dotfiles?
-* http://dotfiles.github.io/ (new developers should just use bash)
 * [What happens when I log in?](http://teaching.idallen.com/cst8207/13w/notes/350_startup_files.html)
 * Bash profile intro http://web.physics.ucsb.edu/~pcs/apps/bash/intro-bash.html
+* Advanced - storing them on github http://dotfiles.github.io/ (new developers should just use bash)
+- [Maria's Presentation 2013](https://docs.google.com/a/yale.edu/presentation/d/1pMwYgHE_O7bXzc4skrPFuYE9u92dtDyYc2xN1QdWGCQ/edit#slide=id.gd46e5ba4_020)
 
 ##Some Features
 * Here are some things you can get the command line to do via your .bash_profile file.
@@ -28,7 +29,3 @@
 
 ##Specific Tips
 - [Git in Bash Prompt](http://code-worrier.com/blog/git-branch-in-bash-prompt/)
-
-
-##Presentations
-- [Maria's Presentation](https://docs.google.com/a/yale.edu/presentation/d/1pMwYgHE_O7bXzc4skrPFuYE9u92dtDyYc2xN1QdWGCQ/edit#slide=id.gd46e5ba4_020)

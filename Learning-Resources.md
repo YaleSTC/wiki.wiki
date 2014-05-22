@@ -20,7 +20,13 @@
 * [Learn the Command Line the Hard Way](http://cli.learncodethehardway.org/book/) - a somewhat long, but complete (exercise-heavy) guide to using the command line. If you're not already comfortable with the command line, you should do this. If you are comfortable with the command line, you should still probably do this.
 
 ###Making it more Usable
-* Dotfiles
+* Here are some things you can get the command line to do via your .bash_profile file.
+  * tab autocompletion
+  * press up arrow to see previous commands
+  * press up arrow to see previous commands that begin with the letters you've typed so far
+  * prompt displays your git branch name and status
+  * prompt displays more information about the current directory
+  * prompt displays your current ruby version (from rbenv)
 
 ##Ruby
 ###Core Content

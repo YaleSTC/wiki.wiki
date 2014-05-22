@@ -1,3 +1,8 @@
+##What are dotfiles?
+* http://dotfiles.github.io/ (new developers should just use bash)
+* [What happens when I log in?](http://teaching.idallen.com/cst8207/13w/notes/350_startup_files.html)
+* Bash profile intro http://web.physics.ucsb.edu/~pcs/apps/bash/intro-bash.html
+
 ##Some Features
 * Here are some things you can get the command line to do via your .bash_profile file.
   * autocompletion

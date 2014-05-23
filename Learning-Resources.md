@@ -29,13 +29,14 @@ apply it to your own computer.
 * [The Git Flow model](http://nvie.com/archives/323) - We follow this methodology of creating branches for features, bug fixes, development, etc.
 * [Learn Git Branching](http://pcottle.github.io/learnGitBranching/) - a very interactive very visual tutorial explaining branching
 * [Git Visual Cheatsheet](http://ndpsoftware.com/git-cheatsheet.html) - great for reference while you're coding ("what's that command again?")
+* [Git - The Simple Guide](http://rogerdudler.github.io/git-guide/) - quick run-through of basic git commands and concepts, good for review
 
 ###Supplementary
 * [The Git Book](http://git-scm.com/book) - A solid, complete reference to Git.
 * [Git from the bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf) - This is geared for those of you with strong CS backgrounds who want to learn how git really works. It's interesting, but definitely **optional**.
 * [Build Git](http://kushagragour.in/blog/2014/01/build-git-learn-git/) - A tutorial where you build your own version of git using javascript. Gives you a deep understanding of how git works.
 * [Handy Git tips to stop you getting fired](http://blog.apiaxle.com/post/handy-git-tips-to-stop-you-getting-fired/)
-
+*[A Guide to Using GitHub Pages](http://www.thinkful.com/learn/a-guide-to-using-github-pages/) - useful tutorial on how to use Github as free web hosting
 
 ##Ruby
 ###Core Content

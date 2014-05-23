@@ -36,7 +36,7 @@ apply it to your own computer.
 * [Git from the bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf) - This is geared for those of you with strong CS backgrounds who want to learn how git really works. It's interesting, but definitely **optional**.
 * [Build Git](http://kushagragour.in/blog/2014/01/build-git-learn-git/) - A tutorial where you build your own version of git using javascript. Gives you a deep understanding of how git works.
 * [Handy Git tips to stop you getting fired](http://blog.apiaxle.com/post/handy-git-tips-to-stop-you-getting-fired/) 
-*[A Guide to Using GitHub Pages](http://www.thinkful.com/learn/a-guide-to-using-github-pages/) - useful tutorial on how to use Github as free web hosting
+* [A Guide to Using GitHub Pages](http://www.thinkful.com/learn/a-guide-to-using-github-pages/) - useful tutorial on how to use Github as free web hosting
 
 ##Ruby
 ###Core Content

@@ -30,6 +30,7 @@ apply it to your own computer.
 * [Learn Git Branching](http://pcottle.github.io/learnGitBranching/) - a very interactive very visual tutorial explaining branching
 * [Git Visual Cheatsheet](http://ndpsoftware.com/git-cheatsheet.html) - great for reference while you're coding ("what's that command again?")
 * [Git - The Simple Guide](http://rogerdudler.github.io/git-guide/) - quick run-through of basic git commands and concepts, good for review
+* [Git Sparknotes Cheatsheet](http://www.git-tower.com/blog/git-cheat-sheet-detail/) - a Sparknotes style cheatsheet for Git commands 
 
 ###Supplementary
 * [The Git Book](http://git-scm.com/book) - A solid, complete reference to Git.

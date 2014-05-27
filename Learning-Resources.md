@@ -1,3 +1,6 @@
+##Setup
+* [What is CRLF?](http://adaptivepatchwork.com/2012/03/01/mind-the-end-of-your-line/)
+
 ##HTML / CSS
 
 ###Essential

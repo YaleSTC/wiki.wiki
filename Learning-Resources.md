@@ -56,9 +56,11 @@ apply it to your own computer.
   * [Why's Poignant Guide Expansion Pak](http://mislav.uniqpath.com/poignant-guide/book/expansion-pak-1.html) - about irb
 * [Matz' Ruby User's Guide](http://www.rubyist.net/~slagell/ruby/) - lots of examples to illustrate points, good table of contents
 
-###Hands-On
-* [Ruby Koans](http://rubykoans.com)
-* [Try Ruby](tryruby.com)
+###Interactive, Hands-On
+* [Try Ruby](tryruby.com) - a quick whirlwind introduction to things that exist in Ruby. Hard to learn Ruby from this but it's good to quickly see what Ruby exists.
+* [Ruby Monk](rubymonk.com/) - a full intro to ruby book with interactive examples. Not as good of a starting point as Chris Pine's LearnToProgram, but a wonderful second resource.
+* [Ruby Koans](http://rubykoans.com) - a thorough test-driven walkthrough of most of Ruby's features. You'd learn soo much about Ruby after doing this, but it's only useful after having programmed using Ruby already.
+
 
 ###For Purchase
 * [Programming Ruby (The Pickaxe Book)](http://pragprog.com/book/ruby4/programming-ruby-1-9-2-0)
@@ -129,6 +131,7 @@ apply it to your own computer.
 * [Eloquent JavaScript - Intro to JS](http://eloquentjavascript.net/contents.html)
 
 ####Interactive
+
 * [CodeSchool](http://www.codecademy.com/tracks/javascript)
 * [Code Academy](http://www.codecademy.com/tracks/javascript)
 

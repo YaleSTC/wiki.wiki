@@ -58,7 +58,7 @@ apply it to your own computer.
 
 ###Interactive, Hands-On
 * [Try Ruby](tryruby.com) - a quick whirlwind introduction to things that exist in Ruby. Hard to learn Ruby from this but it's good to quickly see what Ruby exists.
-* [Ruby Monk](rubymonk.com/) - a full intro to ruby book with interactive examples. Not as good of a starting point as Chris Pine's LearnToProgram, but a wonderful second resource.
+* [Ruby Monk](http://www.rubymonk.com/) - a full intro to ruby book with interactive examples. Not as good of a starting point as Chris Pine's LearnToProgram, but a wonderful second resource.
 * [Ruby Koans](http://rubykoans.com) - a thorough test-driven walkthrough of most of Ruby's features. You'd learn soo much about Ruby after doing this, but it's only useful after having programmed using Ruby already.
 
 

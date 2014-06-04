@@ -97,6 +97,7 @@ apply it to your own computer.
 * [Stuart Ellis' Guide to .erb](http://www.stuartellis.eu/articles/erb/)
 
 ##Rails
+* [Model View Controller (Lynda)](http://www.youtube.com/watch?v=3mQjtk2YDkM)
 * [Agile Web Development with Rails, 4th Ed](http://www.amazon.com/Agile-Web-Development-Rails-Programmers/dp/097669400X)
     * Available in the STC Developers Library
 * [RailsCasts](railscasts.com)

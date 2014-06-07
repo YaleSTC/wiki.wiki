@@ -81,6 +81,7 @@ apply it to your own computer.
 * [SourceMaking's Refactoring Guide](http://sourcemaking.com/refactoring/)
 
 ##Ruby Web Applications
+* [How The Web Works Overview](http://mkcohen.com/how-the-web-works-in-one-easy-lesson)
 * [What are HTTP Requests](http://www.jmarshall.com/easy/http/#whatis)
 * [A Beginner's Guide to HTTP and REST](http://code.tutsplus.com/tutorials/a-beginners-guide-to-http-and-rest--net-16340)
 * [How HTTP Requests relates to Rails](http://dablog.rubypal.com/2008/11/24/restful-rails-for-the-restless)

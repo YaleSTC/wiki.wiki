@@ -65,6 +65,7 @@ apply it to your own computer.
 ###For Purchase
 * [Programming Ruby (The Pickaxe Book)](http://pragprog.com/book/ruby4/programming-ruby-1-9-2-0)
     * Also in STC Developer Library
+* [Eloquent Ruby](http://www.amazon.com/Eloquent-Ruby-Addison-Wesley-Professional-Series/dp/0321584104)
 * [CodeAcademy - Ruby](http://www.codecademy.com/tracks/ruby)
 
 ###Further Reading

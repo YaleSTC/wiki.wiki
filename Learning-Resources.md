@@ -19,6 +19,10 @@
 * [Child Selectors](http://www.w3.org/TR/CSS2/selector.html#child-selectors) vs [Descendant Selectors](http://www.w3.org/TR/CSS2/selector.html#descendant-selectors)
 * [TutsPlus 30 CSS Selectors You Must Memorize](http://code.tutsplus.com/tutorials/the-30-css-selectors-you-must-memorize--net-16048)
 
+###Quick Reference
+* [DocHub.io](http://dochub.io/)
+
+
 ##The Command Line
 * [Learn the Command Line the Hard Way](http://cli.learncodethehardway.org/book/) - a somewhat long, but complete (exercise-heavy) guide to using the command line. If you're not already comfortable with the command line, you should do this. If you are comfortable with the command line, you should still probably do this.
 * Customizing

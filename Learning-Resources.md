@@ -110,6 +110,9 @@ apply it to your own computer.
 * [Getting Started with Rails](http://guides.rubyonrails.org/getting_started.html)
 * [Rails for Zombies](http://www.codeschool.com/courses/rails-for-zombies-redux) (Also see part 2)
 
+###Debugging
+* [A Comprehensive Guide to Debugging Rails](http://www.jackkinsella.ie/2014/06/06/a-comprehensive-guide-to-debugging-rails.html)
+
 ###Testing
 * [Team Treehouse's Intro to RSpec](http://blog.teamtreehouse.com/an-introduction-to-rspec)
 * [The RSpec Book](pragprog.com/book/achbd/the-rspec-book‎)

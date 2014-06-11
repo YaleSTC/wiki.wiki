@@ -114,11 +114,13 @@ apply it to your own computer.
 * [A Comprehensive Guide to Debugging Rails](http://www.jackkinsella.ie/2014/06/06/a-comprehensive-guide-to-debugging-rails.html)
 
 ###Testing
+* [Learn TDD Without Getting Overwhelmed](http://www.justinweiss.com/blog/2014/06/02/how-to-learn-tdd-without-getting-overwhelmed/)
 * [Team Treehouse's Intro to RSpec](http://blog.teamtreehouse.com/an-introduction-to-rspec)
 * [The RSpec Book](pragprog.com/book/achbd/the-rspec-book‎)
     * In STC Developer Library
 * [TutsPlus RSpec](http://code.tutsplus.com/tutorials/ruby-for-newbies-testing-with-rspec--net-21297)
 * [TestFirst](testfirst.org/learn_ruby)
+
 
 ###Advanced
 * [Sync - Realtime Rails Partials - chrismccord](http://chrismccord.com/blog/2013/04/21/sync-realtime-rails-partials/)

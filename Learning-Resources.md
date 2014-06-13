@@ -96,6 +96,9 @@ apply it to your own computer.
 * [Very basic rack application example](https://gist.github.com/mattetti/1447058)
 * [Rails Sinatra Comparison PDF](http://www.christopher-wood.com/papers/RailsSinatraComparison.pdf)
 
+###Sinatra
+* [Sinatra Restafari Book](http://sinatra.restafari.org/book.html)
+
 ###Routes
 * [Wikibooks - Short Rundown](http://en.wikibooks.org/wiki/Ruby_on_Rails/Routing#RESTful_routes)
 * [Restful Rails (advanced)](http://b-simple.de/download/restful_rails_en.pdf)

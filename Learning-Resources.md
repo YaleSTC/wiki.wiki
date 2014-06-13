@@ -77,6 +77,7 @@ apply it to your own computer.
 * [Humble Little Ruby Book](http://www.humblelittlerubybook.com/)
 * [Loops & Iterators](http://www.skorks.com/2009/09/a-wealth-of-ruby-loops-and-iterators/)
 * [Select, Reject, Collect, Inject, Detect](http://matthewcarriere.com/2008/06/23/using-select-reject-collect-inject-and-detect/)
+* [Ruby Exceptions](http://rubylearning.com/satishtalim/ruby_exceptions.html)
 
 ###Cheat Sheets
 * [ZenSpider's Cheat Sheet](http://www.zenspider.com/Languages/Ruby/QuickRef.html)

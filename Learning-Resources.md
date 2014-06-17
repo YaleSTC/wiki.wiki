@@ -59,6 +59,7 @@ apply it to your own computer.
   * [Why's Poignant Guide Chapter 6](http://mislav.uniqpath.com/poignant-guide/book/chapter-6.html) - More Classes in the section after "Cloneberries" cartoon
   * [Why's Poignant Guide Expansion Pak](http://mislav.uniqpath.com/poignant-guide/book/expansion-pak-1.html) - about irb
 * [Matz' Ruby User's Guide](http://www.rubyist.net/~slagell/ruby/) - lots of examples to illustrate points, good table of contents
+* [Humble Little Ruby Book](http://www.humblelittlerubybook.com/)
 
 ###Interactive, Hands-On
 * [Try Ruby](tryruby.com) - a quick whirlwind introduction to things that exist in Ruby. Hard to learn Ruby from this but it's good to quickly see what Ruby exists.
@@ -72,11 +73,11 @@ apply it to your own computer.
 * [Eloquent Ruby](http://www.amazon.com/Eloquent-Ruby-Addison-Wesley-Professional-Series/dp/0321584104)
 * [CodeAcademy - Ruby](http://www.codecademy.com/tracks/ruby)
 
-###Further Reading
-* [Understanding Ruby Symbols](http://glu.ttono.us/articles/2005/08/19/understanding-ruby-symbols)
-* [Humble Little Ruby Book](http://www.humblelittlerubybook.com/)
+### Iterators
 * [Loops & Iterators](http://www.skorks.com/2009/09/a-wealth-of-ruby-loops-and-iterators/)
 * [Select, Reject, Collect, Inject, Detect](http://matthewcarriere.com/2008/06/23/using-select-reject-collect-inject-and-detect/)
+
+###Exceptions & Error Handling
 * [Ruby Exceptions - RubyLearning](http://rubylearning.com/satishtalim/ruby_exceptions.html)
 * [Ruby Exceptions - Bastard's Book](http://ruby.bastardsbook.com/chapters/exception-handling/)
 
@@ -86,6 +87,10 @@ apply it to your own computer.
 
 ###Refactoring
 * [SourceMaking's Refactoring Guide](http://sourcemaking.com/refactoring/)
+
+###Other
+* [Understanding Ruby Symbols](http://glu.ttono.us/articles/2005/08/19/understanding-ruby-symbols)
+
 
 ##Ruby Web Applications
 * [How The Web Works Overview](http://mkcohen.com/how-the-web-works-in-one-easy-lesson)

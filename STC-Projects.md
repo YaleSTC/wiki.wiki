@@ -6,7 +6,7 @@
 - [Roasted pNut](https://github.com/YaleSTC/roasted-pNut)
   - A Lecture Feedback suite, still under development.
 - YaleMobile
-  - iOS Version - YaleMobile (private repository)
+  - iOS Version - [YaleMobile](https://github.com/kiokoo/YaleMobile)
   - Android Version - All Around Yale (private repository)
 - Mailing List Tools (private repository)
   - A suite of apps to allow students to migrate lists from Pantheon -> Mailman or EliApps, and Mailman -> EliApps.

@@ -1,0 +1,1 @@
+See https://github.com/YaleSTC/reservations/wiki/Wiki-Inspiration

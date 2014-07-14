@@ -1,8 +1,10 @@
 ###Under Active Development
 - [Reservations](https://github.com/YaleSTC/reservations)
-  - This application facilitates loaning out equipment, managing reservations and the checkout/checkin process. It is currently used by Bass Media Equipment Checkout Program and 3 other departments at Yale.
+  - This application facilitates loaning out equipment, managing reservations and the checkout/checkin process. It is currently used by Bass Media Equipment Checkout Program and 10 other departments at Yale.
 - [Shifts](https://github.com/YaleSTC/shifts)
   - This Ruby on Rails application is used to manage when and where employees work. It is also used to record time worked and pay employees. It is currently used by STC (4 groups), as well as 3 other departments at Yale. 
+- [Pulse](https://github.com/YaleSTC/pulse) (under development)
+  - This application will constitute a backend for a campus survey tool, integrated with YaleMobile.
 - [Roasted pNut](https://github.com/YaleSTC/roasted-pNut)
   - A Lecture Feedback suite, still under development.
 - YaleMobile
@@ -12,10 +14,11 @@
   - A suite of apps to allow students to migrate lists from Pantheon -> Mailman or EliApps, and Mailman -> EliApps.
   - Also includes features to allow ITS staff to create lists more easily on-demand for students.
 - Wifi Reporter
-  - This iOS mobile app allows students to report problems with Wifi Reception on-campus to Yale ITS, along with diagnostic information.
-  - [Wifi Reporter, iOS part](https://github.com/YaleSTC/wifi-reporter)
-  - [Wifi Reporter, Ruby on Rails part](https://github.com/YaleSTC/wifi_reporter_manager)
-  - Also uses the Service Now Ruby API
+  - This mobile app allows students to report problems with Wifi Reception on-campus to Yale ITS, along with diagnostic information.
+  - [Wifi Reporter, iOS](https://github.com/YaleSTC/wifi-reporter)
+  - [Wifi Reporter, Android](https://github.com/YaleSTC/wifi-reporter-android) (under development)
+  - [Wifi Reporter, Ruby on Rails server](https://github.com/YaleSTC/wifi_reporter_manager)
+  - Also uses the [Service Now Ruby API](https://github.com/YaleSTC/service_now)
 
 ###Maintenance Mode
 - [Kitchen Reservations](https://github.com/YaleSTC/kitchen-reservations)

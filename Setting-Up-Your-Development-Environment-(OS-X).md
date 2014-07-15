@@ -39,6 +39,9 @@ See all of the versions available for install with `rbenv install --list`
 
 This command installs shims for all Ruby executables so that rbenv can access them – **always run this after installing a new version of Ruby!**
 
+## Install a Text Editor
+You should install either [Sublime Text 3](http://www.sublimetext.com/3), [Vim](https://code.google.com/p/macvim/), or [Atom](https://atom.io/).
+
 # Troubleshooting
 ## Having trouble compiling Ruby?
 Are you experiencing errors like: 
@@ -120,7 +123,3 @@ RUBY_CONFIGURE_OPTS="--with-readline-dir=$(brew --prefix readline) --with-openss
 What is this witchcraft?! Nothing too crazy – `RUBY_CONFIGURE_OPTS` is an option provided by ruby-build which allows you to pass build options to the compiler script. The options `--with-readline-dir` and `--with-openssl-dir` should be pretty straightforward, and `brew --prefix [program_name]` just returns the install directory of the program installed via homebrew.
 
 And if this doesn't work, then, damn.
-
-
-## Install a Text Editor
-You should install either [Sublime Text 3](http://www.sublimetext.com/3), [Vim](https://code.google.com/p/macvim/), or [Atom](https://atom.io/).

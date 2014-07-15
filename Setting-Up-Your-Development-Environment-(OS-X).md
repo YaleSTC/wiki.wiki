@@ -1,14 +1,18 @@
-## Install Xcode 5 & Command Line Tools
-https://developer.apple.com/xcode/
+# Follow the GoRails Setup Guide
+Follow all the steps in the GoRails setup guide, but be sure to reference the extra information here as you go. GoRails omits a lot of key information and extra steps in the name of expediency, so you should follow along with this guide as you use the GoRails guide.
 
-After you install Xcode, you'll need to install the Command Line Tools, or else you won't be able to compile anything. Go to Preferences > Downloads > Command Line Tools > Install.
+# STC Dev Rails Setup Guide
+This guide contains the extra info we need that the GoRails guide omits. If there was overlap with their guide and no additional information, then that section won't appear here (hence no rbenv installation section).
 
-If you have a Terminal window open, close it and reopen it.
+## Install XCode Command Line Tools
+If for some reason the Homebrew install script doesn't do it for you, you should [download the latest XCode Command Line Tools.](https://developer.apple.com/xcode/downloads/)
+
+If you have a Terminal window / tab open, close it and reopen it.
 
 ## Install Homebrew
 http://brew.sh/
 
-After you install, then run `brew doctor` to check for any potential conflicts. Do everything `brew doctor` recommends you do.
+After you install, then **run `brew doctor` to check for any potential conflicts.** Do everything `brew doctor` recommends you do.
 
 To set up tab completion, see: https://github.com/mxcl/homebrew/wiki/Tips-N%27-Tricks#command-tab-completion
 
@@ -22,20 +26,21 @@ Although OS X ships with git, it's pretty old, so you'll want to use the latest 
 
 Although you could compile it yourself without a package manager, the uninstallation process (whenever you need to upgrade) is a mofo. Having homebrew manage it is much easier. If you are concerned about having homebrew automatically upgrade it without your consent, you can always run: `brew pin mysql`
 
+## Install Ruby 2
+`rbenv install <version>`
 
-
-## Install rbenv
-```bash
-brew install rbenv
-brew install ruby-build
-```
-
-## Install Ruby 2.0
-`rbenv install 2.0.0-p247*`
-*Use latest patch here unless we discover a reason not to.
+Each Dev project should specify its required Ruby version and patch level.
 [https://github.com/sstephenson/rbenv/#installing-ruby-versions](https://github.com/sstephenson/rbenv/#installing-ruby-versions)
 
-### Having trouble compiling Ruby?
+See all of the versions available for install with `rbenv install --list`
+
+## Rehash rbenv
+`rbenv rehash`
+
+This command installs shims for all Ruby executables so that rbenv can access them – **always run this after installing a new version of Ruby!**
+
+# Troubleshooting
+## Having trouble compiling Ruby?
 Are you experiencing errors like: 
 
 ```bash
@@ -116,10 +121,6 @@ What is this witchcraft?! Nothing too crazy – `RUBY_CONFIGURE_OPTS` is an opti
 
 And if this doesn't work, then, damn.
 
-### Rehash rbenv
-`rbenv rehash`
-
-This command installs shims for all Ruby executables so that rbenv can access them – **always run this after installing a new version of Ruby!**
 
 ## Install a Text Editor
-You should install either [Sublime Text 3](http://www.sublimetext.com/3) or [Vim](https://code.google.com/p/macvim/). You're welcome to try [TextMate 2](http://macromates.com/download) but it's not as good as either Sublime or Vim anymore. It is useful for some Rails / Ruby tasks out of the box though, whereas for Sublime and Vim you'd have to configure several keyboard shortcuts yourself.
+You should install either [Sublime Text 3](http://www.sublimetext.com/3), [Vim](https://code.google.com/p/macvim/), or [Atom](https://atom.io/).

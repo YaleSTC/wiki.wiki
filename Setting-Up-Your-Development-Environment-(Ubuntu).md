@@ -1,14 +1,10 @@
-These instructions work for Ubuntu 12.04 Linux and Fedora 20. 
+These instructions work for Ubuntu 12.04 Linux.
 
 ## Install git
-**Ubuntu:** `sudo apt-get install git`
-
-**Fedora:** `sudo yum install git`
+`sudo apt-get install git`
 
 ## Install MySQL
-**Ubuntu:** `sudo apt-get mysql-server`
-
-**Fedora:** `sudo yum install mariadb-server`
+`sudo apt-get mysql-server`
 
 ## Install Ruby on Rails with rbenv
 [This article](https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-with-rbenv--2) explains how to install Ruby and Rails using rbenv on Ubuntu 12.04.

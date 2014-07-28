@@ -1,0 +1,1 @@
+[Learning Resources on yalestc.github.io](http://yalestc.github.io/resources.html)

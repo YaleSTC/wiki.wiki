@@ -31,7 +31,7 @@ def skip_login?
 end
 
 ```
-In config/environment.rb (inside the class Application < Rails::Application block)
+In config/environment.rb 
 
 ```ruby
 CASClient::Frameworks::Rails::Filter.configure(

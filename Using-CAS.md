@@ -23,3 +23,10 @@ In config/application.rb (inside the class Application < Rails::Application bloc
 ```ruby
 config.rubycas.cas_base_url = 'https://secure.its.yale.edu/cas/'
 ```
+
+#Rails 4
+As of Aug 23, 2014 `rubycas-client` hasn't yet been updated to work with Rails 4, but a fork works!
+```ruby
+gem 'rubycas-client-rails'
+gem 'rubycas-client', :git => "https://github.com/rubycas/rubycas-client"
+```

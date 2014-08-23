@@ -1,4 +1,4 @@
-Put this in your Gemfile:
+Also check out: https://gist.github.com/baygross/2054898
 
 #authentication
 ```ruby

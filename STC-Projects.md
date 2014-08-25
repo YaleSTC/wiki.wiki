@@ -40,11 +40,16 @@
   - David Yao
   - Q Chen
   - Jay Hou
+- Yale Mobile - Public Facing
+- Yale Mobile - Student Facing
 - Wifi Reporter
-- Yale Mobile
+  - Hengchu Zhang - iOS, Rails
+  - Jason Liu - Android
 - YCC Pulse
+  - (1 Rails devs)
+  - Yale Mobile Student Facing Team
 - List Manager
-
+  - (two Rails devs)
 ###Tools
 Mainly for STC use.
 - [Training Scheduler](https://github.com/YaleSTC/training_scheduler)

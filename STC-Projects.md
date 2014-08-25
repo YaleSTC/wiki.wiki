@@ -43,7 +43,7 @@
 - List Manager (Rails)
   - Sylvan Zheng
   - (1 more Rails dev)
-- Yale Mobile - Public Facing
+- Yale Mobile - Student-Facing & Public-Facing
   - Android
     - Jason Liu - Tech Lead
     - Charly Walther - PM?
@@ -55,14 +55,16 @@
     - Hannia Zia - PM?
     - Minh Tri Pham
     - Jenny Allen
-- Yale Mobile - Student Facing
-  - (same as Public facing? tbd)
 - Wifi Reporter
   - Hengchu Zhang - iOS, Rails
   - Jason Liu - Android
 - YCC Pulse
   - (1 more experienced Rails dev)
-  - Yale Mobile Student Facing Team
+  - + Yale Mobile Team
+- Specialists
+  - Henok Addis - PM (to be assigned)
+  - Eric Peterson - UX (to be assigned)
+
 
 ###Tools
 Mainly for STC use.

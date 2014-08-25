@@ -35,11 +35,11 @@
   - Aaron Effron
 - Shifts
   - Simon Podhajsky - Tech Lead + PM
-  - Peter Nguyen
-  - Thomas Weng
-  - David Yao
-  - Q Chen
+  - Thomas Weng - ?
+  - David Yao - ?
   - Jay Hou
+  - Q Chen
+  - Peter Nguyen
 - List Manager (Rails)
   - Sylvan Zheng
   - (1 more Rails dev)

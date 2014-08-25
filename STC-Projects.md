@@ -29,6 +29,7 @@
 ###Developers
 - Reservations
   - Oren Kanner - Tech Lead + PM
+  - Raph Leung
   - David Kurkovskiy
   - Dylan Visher
   - John Orland
@@ -40,6 +41,7 @@
   - Jay Hou
   - Q Chen
   - Peter Nguyen
+  - Hugh O'Cinneiede - Part-time Consultant
 - List Manager (Rails)
   - Sylvan Zheng
   - (1 more Rails dev)

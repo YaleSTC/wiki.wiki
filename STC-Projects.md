@@ -59,7 +59,7 @@
   - Hengchu Zhang - iOS, Rails
   - Jason Liu - Android
 - YCC Pulse
-  - (1 more experienced Rails dev)
+  - Jay Hou
   - + Yale Mobile Team
 - Specialists
   - Henok Addis - PM (to be assigned)

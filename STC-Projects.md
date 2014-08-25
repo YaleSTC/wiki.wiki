@@ -64,8 +64,10 @@
   - Jay Hou
   - + Yale Mobile Team
 - Specialists
+  - Sara Hamilton - Relationship Coordinator
   - Henok Addis - PM (to be assigned)
   - Eric Peterson - UX (to be assigned)
+
 
 
 ###Tools

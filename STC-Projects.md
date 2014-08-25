@@ -36,8 +36,8 @@
   - Aaron Effron
 - Shifts
   - Simon Podhajsky - Tech Lead + PM
-  - Thomas Weng - ?
-  - David Yao - ?
+  - Thomas Weng
+  - David Yao
   - Jay Hou
   - Q Chen
   - Peter Nguyen
@@ -48,13 +48,13 @@
 - Yale Mobile - Student-Facing & Public-Facing
   - Android
     - Jason Liu - Tech Lead
-    - Charly Walther - PM?
+    - Charly Walther - PM
     - Stan Swidwinski
     - George Saussy
     - Carsten Peterson
   - iOS
     - Hengchu Zhang - Tech Lead
-    - Hannia Zia - PM?
+    - Hannia Zia - PM
     - Minh Tri Pham
     - Jenny Allen
 - Wifi Reporter

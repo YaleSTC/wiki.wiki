@@ -40,16 +40,30 @@
   - David Yao
   - Q Chen
   - Jay Hou
+- List Manager (Rails)
+  - Sylvan Zheng
+  - (1 more Rails dev)
 - Yale Mobile - Public Facing
+  - Android
+    - Jason Liu - Tech Lead
+    - Charly Walther - PM?
+    - Stan Swidwinski
+    - George Saussy
+    - Carsten Peterson
+  - iOS
+    - Hengchu Zhang - Tech Lead
+    - Hannia Zia - PM?
+    - Minh Tri Pham
+    - Jenny Allen
 - Yale Mobile - Student Facing
+  - (same as Public facing? tbd)
 - Wifi Reporter
   - Hengchu Zhang - iOS, Rails
   - Jason Liu - Android
 - YCC Pulse
-  - (1 Rails devs)
+  - (1 more experienced Rails dev)
   - Yale Mobile Student Facing Team
-- List Manager
-  - (two Rails devs)
+
 ###Tools
 Mainly for STC use.
 - [Training Scheduler](https://github.com/YaleSTC/training_scheduler)

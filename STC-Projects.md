@@ -26,6 +26,22 @@
 - [Trumbull Housing App](https://github.com/YaleSTC/housing)
   - Used by Trumbull College in Spring 2013 and 2014.
 
+###Developers
+- Reservations
+  - Oren Kanner - Tech Lead + PM
+  - David Kurkovskiy
+  - Dylan Visher
+  - John Orland
+  - Aaron Effron
+- Shifts
+  - Simon Podhajsky - Tech Lead + PM
+  - Peter Nguyen
+  - Thomas Weng
+  - David Yao
+  - Q Chen
+  - Jay Hou
+
+
 ###Tools
 Mainly for STC use.
 - [Training Scheduler](https://github.com/YaleSTC/training_scheduler)

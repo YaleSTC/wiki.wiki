@@ -2,7 +2,7 @@
 - [Reservations](https://github.com/YaleSTC/reservations)
   - This application facilitates loaning out equipment, managing reservations and the checkout/checkin process. It is currently used by Bass Media Equipment Checkout Program and 10 other departments at Yale.
 - [Shifts](https://github.com/YaleSTC/shifts)
-  - This Ruby on Rails application is used to manage when and where employees work. It is also used to record time worked and pay employees. It is currently used by STC (4 groups), as well as 3 other departments at Yale. 
+  - This Ruby on Rails application is used to manage when and where employees work. It is also used to record time worked and pay employees. It is currently used by [STC](http://its.yale.edu/centers/student-technology-collaborative) (4 groups), as well as 3 other departments at Yale. 
 - [Pulse](https://github.com/YaleSTC/pulse) (under development)
   - This application will constitute a backend for a campus survey tool, integrated with YaleMobile.
 - [Roasted pNut](https://github.com/YaleSTC/roasted-pNut)

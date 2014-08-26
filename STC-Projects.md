@@ -44,7 +44,7 @@
   - Hugh O'Cinneiede - Part-time Consultant
 - List Manager (Rails)
   - Sylvan Zheng
-  - (1 more Rails dev)
+  - Henok Addis
 - Yale Mobile - Student-Facing & Public-Facing
   - Android
     - Jason Liu - Tech Lead
@@ -62,6 +62,7 @@
   - Jason Liu - Android
 - YCC Pulse
   - Jay Hou
+  - Henok Addis
   - + Yale Mobile Team
 - Specialists
   - Sara Hamilton - Relationship Coordinator

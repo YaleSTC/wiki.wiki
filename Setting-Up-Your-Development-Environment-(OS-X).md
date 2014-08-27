@@ -1,5 +1,5 @@
 # Follow the GoRails Setup Guide
-Follow all the steps in the GoRails setup guide, but be sure to reference the extra information in the [STC Dev Rails Setup Guide](#stc-dev-rails-setup-guide) as you go. GoRails omits a lot of key information and extra steps in the name of expediency, so you should follow along with this guide as you use the GoRails guide.
+Follow all the steps in the GoRails setup guide, but be sure to reference the extra information in the [SDMP Dev Rails Setup Guide](#sdmp-dev-rails-setup-guide) as you go. GoRails omits a lot of key information and extra steps in the name of expediency, so you should follow along with this guide as you use the GoRails guide.
 
 # SDMP Dev Rails Setup Guide
 This guide contains the extra info we need that the GoRails guide omits. If there was overlap with their guide and no additional information, then that section won't appear here (hence no rbenv installation section).

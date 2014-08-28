@@ -1,4 +1,4 @@
-###Under Active Development
+### Under Active Development
 - [Reservations](https://github.com/YaleSTC/reservations)
   - This application facilitates loaning out equipment, managing reservations and the checkout/checkin process. It is currently used by Bass Media Equipment Checkout Program and 10 other departments at Yale.
 - [Shifts](https://github.com/YaleSTC/shifts)
@@ -28,22 +28,23 @@
 
 ###Developers
 - Reservations
-  - Oren Kanner - Tech Lead + PM
+  - [Oren Kanner](https://github.com/orenyk) - Tech Lead + PM
   - Raph Leung
   - David Kurkovskiy
   - Dylan Visher
   - John Orland
   - Aaron Effron
 - Shifts
-  - Simon Podhajsky - Tech Lead + PM
+  - [Simon Podhajsky](https://github.com/shippy) - Tech Lead + PM
   - Thomas Weng
   - David Yao
   - Jay Hou
   - Q Chen
   - Peter Nguyen
+  - [Machisté Quintana](https://github.com/mnquintana) - Rails Consultant
   - Hugh O'Cinneiede - Part-time Consultant
 - List Manager (Rails)
-  - Sylvan Zheng
+  - [Sylvan Zheng](https://github.com/squidgetx)
   - Henok Addis
 - Yale Mobile - Student-Facing & Public-Facing
   - Android

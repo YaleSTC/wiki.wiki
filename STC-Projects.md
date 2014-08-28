@@ -48,13 +48,13 @@
 - Yale Mobile - Student-Facing & Public-Facing
   - Android
     - Jason Liu - Tech Lead
-    - Charly Walther - PM
     - Stan Swidwinski
     - George Saussy
     - Carsten Peterson
   - iOS
     - Hengchu Zhang - Tech Lead
     - Hannia Zia - PM
+    - Charly Walther - PM
     - Minh Tri Pham
     - Jenny Allen
 - Wifi Reporter

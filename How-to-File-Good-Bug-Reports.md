@@ -1,4 +1,4 @@
-1. Find the Issue tracker for the app you're using.
+1. Attempt to find any existing Issues for this bug. If there are some, add a comment to them if there is anything new about your context. If there are none, file a new one.
 1. If there are multiple versions of the app under test, make clear what release / branch / commit you're reporting the bug for.
 1. Include a brief, clear description of the problem. What is the expected behavior? What is the actual behavior?
 1. If possible, include a screenshot. This is super-easy with GitHub - just paste it into the textarea and it will auto-upload to cloud GitHub's storage.

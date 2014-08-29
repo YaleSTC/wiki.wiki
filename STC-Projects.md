@@ -50,7 +50,6 @@
   - Android
     - Jason Liu - Tech Lead
     - Stan Swidwinski
-    - George Saussy
     - Carsten Peterson
   - iOS
     - Hengchu Zhang - Tech Lead

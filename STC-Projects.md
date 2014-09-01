@@ -30,9 +30,6 @@
 - Reservations
   - [Oren Kanner](https://github.com/orenyk) - Tech Lead + PM
   - Raph Leung
-  - David Kurkovskiy
-  - Dylan Visher
-  - John Orland
   - Aaron Effron
 - Shifts
   - [Simon Podhajsky](https://github.com/shippy) - Tech Lead + PM

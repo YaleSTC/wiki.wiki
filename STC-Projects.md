@@ -31,12 +31,12 @@
   - [Oren Kanner](https://github.com/orenyk) - Tech Lead + PM
   - Raph Leung
   - Aaron Effron
+  - Q Chen
 - Shifts
   - [Simon Podhajsky](https://github.com/shippy) - Tech Lead + PM
   - Thomas Weng
   - David Yao
   - Jay Hou
-  - Q Chen
   - Peter Nguyen
   - [Machisté Quintana](https://github.com/mnquintana) - Rails Consultant
   - Hugh O'Cinneiede - Part-time Consultant

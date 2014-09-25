@@ -27,12 +27,12 @@
   - Used by Trumbull College in Spring 2013 and 2014.
 
 ###Developers
-- Reservations
+- Reservations - Oren
   - [Oren Kanner](https://github.com/orenyk) - Tech Lead + PM
   - Raph Leung
   - Aaron Effron
   - Q Chen
-- Shifts
+- Shifts - Simon
   - [Simon Podhajsky](https://github.com/shippy) - Tech Lead + PM
   - Thomas Weng
   - David Yao
@@ -40,24 +40,24 @@
   - Peter Nguyen
   - [Machisté Quintana](https://github.com/mnquintana) - Rails Consultant
   - Hugh O'Cinneiede - Part-time Consultant
-- List Manager (Rails)
+- List Manager (Rails) - Sylvan
   - [Sylvan Zheng](https://github.com/squidgetx)
   - Henok Addis
 - Yale Mobile - Student-Facing & Public-Facing
-  - Android
+  - Android - Jason Liu
     - Jason Liu - Tech Lead
     - Stan Swidwinski
     - Carsten Peterson
-  - iOS
+  - iOS - Hengchu Zhang
     - Hengchu Zhang - Tech Lead
     - Hannia Zia - PM
     - Charly Walther - PM
     - Minh Tri Pham
     - Jenny Allen
-- Wifi Reporter
+- Wifi Reporter - Hannia
   - Hengchu Zhang - iOS, Rails
   - Jason Liu - Android
-- YCC Pulse
+- YCC Pulse - Henok
   - Jay Hou
   - Henok Addis
   - + Yale Mobile Team

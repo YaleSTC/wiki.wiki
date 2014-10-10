@@ -27,12 +27,27 @@
 
 ### Git
 
-- [Try Git](http://www.codeschool.com/courses/try-git) - A great interactive intro to git. Start here. 
-- [Git Immersion](http://gitimmersion.com/) - A great next step to take what you learned in ‘Try Git’ and apply it to your own computer. 
-- [Pro Git](http://git-scm.com/book) - the reference book for git. 
-- [Git from the Bottom Up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf) (pdf) 
-- [Git branching model](http://nvie.com/posts/a-successful-git-branching-model/) 
+#### Learning Git
+1. [Try Git](http://www.codeschool.com/courses/try-git) - A great interactive intro to git. Start here. `15 min`
+1. ["Git Immersion" Tutorial](http://gitimmersion.com/) - A great next step to take what you learned in ‘Try Git’ and apply it to your own computer. `~5-7h`
+1. [Explain Git Concepts with D3](http://onlywei.github.io/explain-git-with-d3/#) - A visual guide. Type a command in their virtual terminal and see how things move. Shows you what's going on when you do each command. `30 min`
+1. ["Learn Git Branching" Visual Tutorial](http://pcottle.github.io/learnGitBranching/) - A very visual guide, like the one above. Type a command in their virtual terminal to solve each "level". Levels are sort of like puzzles - each one reinforces an important git concept. Recommend doing items in both the "Main" tab and the "Remote" tab. `3-6h`
+1. [A Successful Git Branching Model](http://nvie.com/posts/a-successful-git-branching-model/) - how many teams use git/github/branches to coordinate their efforts. `15 min`
+
+#### Videos
+- [GitHub Music Video](http://www.youtube.com/watch?v=qT90jZP58jM)
+- [GIT SCM Videos](http://git-scm.com/videos) - `4 videos, ~5min each` - "What is Version Control?", "What is Git?", "Get Going with Git", "Quick Wins with Git"
+- [Git for Ages 4 and Up](http://www.youtube.com/watch?v=1ffBJ4sVUb4) - `1h 40m video` Recorded at a conference, slow presentation pace, good to have on in the background sometime. He really breaks down the concepts into manageable parts.
+
+#### Reference Tools
+While you're trying to use git, refer to these
+- [Pro Git](http://git-scm.com/book) - the reference book for git. Want to know what "git revert" (or any command) really does? Check it out here!
 - [Git Visual Cheatsheet](http://ndpsoftware.com/git-cheatsheet.html) - great for reference while you’re coding (“what’s that command again?”) 
+- Oops! Something went wrong [So You Have A Mess On Your Hands](http://justinhileman.info/article/git-pretty/) - flowchart that helps you decide how to fix the situation.
+
+#### Advanced Reading
+- [Git from the Bottom Up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf) - If you've used git some already and you want to know how it /really/ works, this pdf is for you.
+- - Make your own (simplified) git using javascript. A great walkthrough if you sorta know git and sorta know javascript, helps you learn them both much better.
 
 #### Create and sync a local branch with Github
 

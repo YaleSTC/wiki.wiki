@@ -45,6 +45,8 @@ While you're trying to use git, refer to these
 - [Pro Git](http://git-scm.com/book) - the reference book for git. Want to know what "git revert" (or any command) really does? Check it out here!
 - [Git Visual Cheatsheet](http://ndpsoftware.com/git-cheatsheet.html) - great for reference while you’re coding (“what’s that command again?”) 
 - Oops! Something went wrong [So You Have A Mess On Your Hands](http://justinhileman.info/article/git-pretty/) - flowchart that helps you decide how to fix the situation.
+- [Git The Simple Guide](http://rogerdudler.github.io/git-guide/index.html) - Nice pretty overview, some nice images.
+
 
 #### Advanced Reading
 - [Git from the Bottom Up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf) - If you've used git some already and you want to know how it /really/ works, this pdf is for you.

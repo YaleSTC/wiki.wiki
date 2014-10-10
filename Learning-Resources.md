@@ -48,7 +48,7 @@ While you're trying to use git, refer to these
 
 #### Advanced Reading
 - [Git from the Bottom Up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf) - If you've used git some already and you want to know how it /really/ works, this pdf is for you.
-- - Make your own (simplified) git using javascript. A great walkthrough if you sorta know git and sorta know javascript, helps you learn them both much better.
+- [Build Git in Javascript](http://kushagragour.in/blog/2014/01/build-git-learn-git/) - Make your own (simplified) git using javascript. A great walkthrough if you sorta know git and sorta know javascript, helps you learn them both much better.
 
 #### Create and sync a local branch with Github
 

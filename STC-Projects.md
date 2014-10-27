@@ -37,7 +37,6 @@
   - Thomas Weng
   - David Yao
   - Jay Hou
-  - Peter Nguyen
   - [Machisté Quintana](https://github.com/mnquintana) - Rails Consultant
   - Hugh O'Cinneiede - Part-time Consultant
 - List Manager (Rails) - Sylvan

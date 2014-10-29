@@ -65,7 +65,7 @@
   - Henok Addis - PM (to be assigned)
   - Eric Peterson - UX (to be assigned)
   - Jessica Yang - UX
-
+  - Walden Davis - UX
 
 ###Tools
 Mainly for STC use.

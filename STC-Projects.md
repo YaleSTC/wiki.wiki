@@ -64,7 +64,7 @@
   - Sara Hamilton - Relationship Coordinator
   - Henok Addis - PM (to be assigned)
   - Eric Peterson - UX (to be assigned)
-
+  - Jessica Yang - UX
 
 
 ###Tools

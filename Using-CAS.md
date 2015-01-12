@@ -42,7 +42,7 @@ CASClient::Frameworks::Rails::Filter.configure(
 ```
 
 #Rails 4
-As of Aug 23, 2014 `rubycas-client` hasn't yet been updated to work with Rails 4, but a fork works!
+As of Aug 23, 2014 `rubycas-client` hasn't yet been updated to work with Rails 4 in the RubyGems repository, but it works straight from GitHub!
 ```ruby
 gem 'rubycas-client', :git => "https://github.com/rubycas/rubycas-client"
 ```
